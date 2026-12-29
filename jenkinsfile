@@ -11,7 +11,7 @@ pipeline {
         AWS_ACCOUNT_ID = '042513326389'
         ECR_REPO = '042513326389.dkr.ecr.ap-south-1.amazonaws.com/student-blue'
         EKS_CLUSTER = 'my-eks-cluster'
-        S3_BUCKET = 'blue-pipeline-shreyasbuilds.fun'
+        S3_BUCKET = 'blue-pipeline-bucket'
         IMAGE_TAG = "blue-${BUILD_NUMBER}"
     }
 
@@ -104,7 +104,7 @@ pipeline {
         //stage('Trivy Image Scan') {
         //    steps {
         //        sh '''
-         //           trivy image --scanners vuln \
+                    trivy image --scanners vuln \
         //            --severity HIGH,CRITICAL \
         //            --exit-code 0 student:${IMAGE_TAG}
         //        '''
