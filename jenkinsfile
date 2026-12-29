@@ -104,7 +104,7 @@ pipeline {
         //stage('Trivy Image Scan') {
         //    steps {
         //        sh '''
-                    trivy image --scanners vuln \
+         //           trivy image --scanners vuln \
         //            --severity HIGH,CRITICAL \
         //            --exit-code 0 student:${IMAGE_TAG}
         //        '''
