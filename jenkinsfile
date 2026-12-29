@@ -11,7 +11,7 @@ pipeline {
         AWS_ACCOUNT_ID = '042513326389'
         ECR_REPO = '042513326389.dkr.ecr.ap-south-1.amazonaws.com/student-blue'
         EKS_CLUSTER = 'my-eks-cluster'
-        S3_BUCKET = 'blue-pipeline-bucket'
+        S3_BUCKET = 'blue-pipeline-shreyasbuilds.fun'
         IMAGE_TAG = "blue-${BUILD_NUMBER}"
     }
 
