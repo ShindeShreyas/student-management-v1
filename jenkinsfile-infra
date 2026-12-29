@@ -14,7 +14,7 @@ pipeline {
         stage('Git Checkout') {
             steps {
                 git branch: 'master',
-                    url: 'https://github.com/mayurpandit25/student-management-v1.git'
+                    url: 'https://github.com/ShindeShreyas/student-management-v1.git'
             }
         }
 
