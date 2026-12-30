@@ -3,12 +3,12 @@ kind: Service
 metadata:
   name: student-svc
 spec:
-  type: LoadBalancer
+  type: NodePort
   selector:
     app: student
     version: blue
   ports:
-    - name: http
-      port: 80
+    - port: 8080
       targetPort: 8080
-      protocol: TCP
+      nodePort: 30001
+
